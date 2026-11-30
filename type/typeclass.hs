@@ -35,7 +35,7 @@ f g x = x == g x
 
 
 
--- A type class is defined using class syntax. 
+-- A typeclass is defined using class syntax. 
 -- Here’s a class Size that contains one function, `size`
 class Size a where
   size :: a -> Int
@@ -83,7 +83,7 @@ instance Example Int where
 
 
 
--- Final summary: So class is like a interface in java.
+-- Final summary: So class is like the interface in java.
 main = do
     print(size [True,False])
     print(example::Int)

@@ -18,7 +18,7 @@
     -- * is a binary operation * :: S X S -> S
     -- * is associative
 
--- Monoid is a semigroup with an identity element e such that e * a = a for all a \in S.
+
 
 -- Haskell has a type class Semigroup (defined in the module Data.Semigroup) 
 -- that can be used when a type has one clear associative operation.
@@ -31,11 +31,16 @@ data Sum a = Sum a
 
 instance Num a => Semigroup (Sum a) where
   Sum a <> Sum b  =  Sum (a+b)
+-- NOTE: `<>` is just a mark of our binary operation on Sum. We can use others.
 
+
+-- Monoid is a semigroup with an identity element e such that e * a = a for all a \in S.
 
 -- class Semigroup a => Monoid a where
 --   -- The neutral element
 --   mempty :: a
+
+
 
 instance Num a => Monoid (Sum a) where
   mempty = Sum 0

@@ -5,7 +5,7 @@
 -- data Ordering = LT | EQ | GT
 
 -- definition of a type with three values
--- enumerations
+-- like enumerations
 data Color = Red | Green | Blue
 
 -- a function that uses pattern matching on our new type
@@ -21,7 +21,7 @@ data Shape = Circle Float | Rectangle Float Float | Point
 
 -- Constructors
 -- The things on the right hand side of a data declaration are called constructors
--- e.g., :t Clue = Club :: Int -> Card
+-- e.g., Club, and Heart and so on. And the type is Club :: Int -> Card
 data Card = Joker | Heart Int | Club Int | Spade Int | Diamond Int
 
 -- Algebraic?
@@ -41,8 +41,11 @@ data Complex = Two Bool Bool | One Bool | None
 -- You can also define datatypes using record syntax:
 -- data TypeName = Constructor { field1 :: Field1Type, field2 :: Field2Type }
 data Saber = Constructor { name :: String, age :: Int }
+-- non-record syntax
+data Saber' = Constructor' String Int
 
-
+person = Constructor "Saber" 20
 
 main = do
     print(rgb Red)
+
