@@ -70,3 +70,9 @@ main = do
 -- “something I can map over”, or perhaps “a container”.
 
 
+
+
+-- Lawful Instances
+
+-- fmap id      === id
+-- fmap (f . g) === fmap f . fmap g
